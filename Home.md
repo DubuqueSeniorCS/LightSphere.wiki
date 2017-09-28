@@ -31,3 +31,5 @@
 Each strip is 60cm
 
 18 LEDs per strip
+
+![LED Strip Configuration](https://image.flaticon.com/icons/png/512/44/44713.png)
