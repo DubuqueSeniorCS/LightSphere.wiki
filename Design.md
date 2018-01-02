@@ -7,4 +7,7 @@ The circuit design uses the [fritzing app](http://fritzing.org/home/) to create 
 
 https://github.com/adafruit/Fritzing-Library
 
+Download here:
+http://fritzing.org/projects/lightsphere
+
 
