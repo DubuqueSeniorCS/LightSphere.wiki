@@ -3,11 +3,12 @@ The circuit design uses the [fritzing app](http://fritzing.org/home/) to create 
 
 1. Download and open Fritzing.exe (for Windows)
 2. Import Parts such as AdaFruit.fzbz
-3. Open LitghSphere.fzz project in Fritzing App
+3. Open LightSphere.fzz project in Fritzing App
 
 https://github.com/adafruit/Fritzing-Library
 
 Download here:
+
 http://fritzing.org/projects/lightsphere
 
 
