@@ -1,8 +1,10 @@
 # Circuit Design
 The circuit design uses the [fritzing app](http://fritzing.org/home/) to create the documentation for soldering and wiring the neopixel strips to the fadecandy and raspberry pi. 
 
+1. Download and open Fritzing.exe (for Windows)
+2. Import Parts such as AdaFruit.fzbz
+3. Open LitghSphere.fzz project in Fritzing App
 
-http://fritzing.org/projects/raspberry-pi-3
+https://github.com/adafruit/Fritzing-Library
 
-http://fritzing.org/media/fritzing-repo/projects/r/raspberry-pi-3/fritzing/Raspberry%20Pi%203_3.fzpz
 
